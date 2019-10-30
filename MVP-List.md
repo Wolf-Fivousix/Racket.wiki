@@ -1,14 +1,8 @@
 Discord Feature List:
 
-Servers
-Channels within servers
-Live Chat
-Direct Messaging via private servers
+???????, a Discord clone, is a live chat application that allows users to communicate through messages in real time. Users can join different servers to join different communities. You can also privately chat with your friends through a private server.
 
-Home:       Friends List
-            Direct Message to Friends
-Servers:    Selvagens
-                Channels
-                    Message History
-                Members
-================================
+1. Servers
+1. Channels within servers
+1. Live Chat
+1. Direct Messaging via private servers

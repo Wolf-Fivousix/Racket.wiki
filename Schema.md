@@ -44,6 +44,8 @@ Schema:
 
 * `author` references `users`
 
+
+
 Is this joins table needed, since I have an author in the message itself?
 I will not be looking for messages from users.
 ## `Messages`

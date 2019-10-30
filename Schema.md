@@ -1,7 +1,6 @@
 Schema:
     
 ## `Users`
-
 | column name       | data type | details                   |
 |-------------------|-----------|---------------------------|
 | **`id`**              | integer   | not null, primary key     |
@@ -44,4 +43,14 @@ Schema:
 | **`updated_at`** | datetime  | not null                       |
 
 * `author` references `users`
-================================
+
+Is this joins table needed, since I have an author in the message itself?
+I will not be looking for messages from users.
+## `Messages`
+| column name      | data type | details                        |
+|------------------|-----------|--------------------------------|
+| **`id`**         | integer   | not null, primary key          |
+| **`user`**       | integer   | not null, indexed, foreign key |
+| **`message`**    | integer   | not null, foreign key          |
+| **`created_at`** | datetime  | not null                       |
+| **`updated_at`** | datetime  | not null                       |

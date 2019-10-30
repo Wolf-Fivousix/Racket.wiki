@@ -1,8 +1,8 @@
 Schema:
     
 ## `Users`
-| column name       | data type | details                   |
-|-------------------|-----------|---------------------------|
+| column name           | data type | details                   |
+|-----------------------|-----------|---------------------------|
 | **`id`**              | integer   | not null, primary key     |
 | **`username`**        | string    | not null, indexed         |
 | **`email`**           | string    | not null, indexed, unique |
@@ -26,14 +26,28 @@ Schema:
 | **`id`**         | integer   | not null, primary key |
 | **`owner`**      | integer   | not null, foreign key |
 | **`name`**       | string    | not null, indexed     |
-| **`messages`**   | integer   | foreign key           |
+| **`channels`**   | integer   | indexed, foreign key  |
 | **`created_at`** | datetime  | not null              |
 | **`updated_at`** | datetime  | not null              |
 
 * `owner` references `users`
+* `channels` references `channels`
 * add index on name, unique: true
 
-## `Message`
+## `Channels`
+| column name      | data type | details                   |
+|------------------|-----------|---------------------------|
+| **`id`**           | integer   | not null, primary key   |
+| **`title`**        | string    | not null                |
+| **`server_id`**    | integer   | not null, foreign key   |
+| **`messages_ids`** | integer   | foreign key             |
+| **`created_at`**   | datetime  | not null                |
+| **`updated_at`**   | datetime  | not null                |
+
+* `server_id` references `Servers`
+* `messages_ids` references `Messages`
+
+## `Messages`
 | column name      | data type | details                        |
 |------------------|-----------|--------------------------------|
 | **`id`**         | integer   | not null, primary key          |

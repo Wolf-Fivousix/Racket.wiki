@@ -33,7 +33,23 @@
 
     },
 
-    servers: { },
+    servers: {
+      1: {
+        id: 1,
+        owner: 1,
+        name: "My Own Server =D",
+        channels: [1, 2, 5, 7, 8],
+      },
+
+      3: {
+
+      },
+
+      6: {
+
+      },
+
+    },
 
     channels: { },
 

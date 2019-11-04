@@ -1,9 +1,8 @@
+````javascript
 {
 
   entities: {
-
     users: {
-
       1: {
         id: 1,
         username: "Wolf",
@@ -30,7 +29,6 @@
         friends_ids: [3, 8, 15, 29, 102],
         servers_ids: [5, 10, 18],
       },
-
     },
 
     servers: {
@@ -38,43 +36,85 @@
         id: 1,
         owner: 1,
         name: "My Own Server =D",
-        channels: [1, 2, 5, 7, 8],
+        channels: [1, 2, 5,]
+      },
+
+      2: {
+        id: 2,
+        owner: 298,
+        name: "Overwatch",
+        channels: [3, 6, 9]
       },
 
       3: {
+        id: 3,
+        owner: 3,
+        name: "Racket Team",
+        channels: [4, 7]
+      },
+    },
 
+    channels: {
+      1: {
+        id: 1,
+        title: "General",
+        server_id: 1,
+        messages_ids: [1]
+      },
+
+      2: {
+        id: 2,
+        title: "Free Chat Channel",
+        server_id: 2,
+        messages_ids: [2, 3, 4, 6, 10, 23, 24, 27, 30, 33]
+      },
+
+      3: {
+        id: 3,
+        title: "PvP strategy",
+        server_id: 2,
+        messages_ids: [7, 8, 9, 12, 13, 14]
+      }
+    },
+
+    messages: {
+      1: {
+        id: 1,
+        author: 1,
+        text: "This is my first message! Hello Racket World! =)"
+      },
+
+      2: {
+        id: 2,
+        author: 3,
+        text: "This server is Overwatch, go back to your Fallout 76 server!"
       },
 
       6: {
-
+        id: 6,
+        author: 3,
+        text: "Hey Folks, who's up for some PvP tonight?"
       },
 
-    },
-
-    channels: { },
-
-    messages: { }
-
-  }
+      10: {
+        id: 10,
+        author: 1,
+        text: "This Racket Server will hold all our projects conversation! How awesome is that?"
+      }
+    }
+  },
 
   ui: {
-
     loading: true/false
-
   },
 
   errors: {
-
     login: ["Incorrect username/password combination"],
-
     serverForm: ["Server name cannot be blank"],
-
   },
 
   session: {
-
     currentUserId: 25
-
   }
-
 }
+````

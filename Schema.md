@@ -45,12 +45,10 @@
 | **`id`**           | integer   | not null, primary key   |
 | **`title`**        | string    | not null                |
 | **`server_id`**    | integer   | not null, foreign key   |
-| **`messages_ids`** | integer   | foreign key             |
 | **`created_at`**   | datetime  | not null                |
 | **`updated_at`**   | datetime  | not null                |
 
 * `server_id` references `Servers`.
-* `messages_ids` references `Messages`.
 
 ## `messages`
 | column name      | data type | details                        |

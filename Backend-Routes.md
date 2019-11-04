@@ -1,3 +1,7 @@
+# HTML
+* `GET /` - Landing Page.
+
+# API Endpoints(Backend)
 ## `Users`
 * `POST /api/users` - sign up.
 
@@ -10,6 +14,10 @@
 * `POST /api/servers/:id` - create a server.
 * `PATCH /api/servers/:id` - update a server.
 * `DELETE /api/servers/:id` - delete a server.
+
+## `Server_Members`
+* `POST /api/serverMembers` - Add a user to a server.
+* `DELETE /api/serverMembers/:id` - Remove a user from a server.
 
 ## `Channels`
 * `GET /api/channels/:id` - returns a channel.

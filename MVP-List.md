@@ -15,9 +15,10 @@ Racket, a Discord clone, is a live chat application that allows users to communi
 * Logged in users can create a new server.
 * Server owner can delete the server.
 * Servers hold messages sent by members.
-* Adequate styling
-* Smooth, bug-free navigation
-* Adequate and appropriate seeds to demonstrate the feature
+* Adequate styling.
+* Smooth, bug-free navigation.
+* Adequate and appropriate seeds to demonstrate the feature.
+* Messages within the server are CRUD. They can be created, updated and deleted. Anytime they are fetched they will be read.
 
 ### 5. Channels within servers (1 day)
 * Servers can have multiple chat channels.

@@ -3,7 +3,7 @@ Racket, a Discord clone, is a live chat application that allows users to communi
 ### 1. New account creation, login, and guest/demo login (2 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (creating chirps & likes)
+* Users can't use certain features without logging in (accessing servers & sending messages)
 
 ### 2. A production README (1 day)
 * Polished look and professional sounding.
@@ -24,7 +24,7 @@ Racket, a Discord clone, is a live chat application that allows users to communi
 * Channels hold messages ordered by date.
 
 ### 6. Live Chat (3 days)
-* Sending a message gets updated in realtime without the need for refreshing the page.
+* Sending a message gets updated in real time without the need for refreshing the page.
 
 ### 7. Direct Messaging via private servers (1 day)
 * Logged in users can send private messages to friends in their friend list.

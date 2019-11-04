@@ -1,6 +1,4 @@
-Schema:
-    
-## `Users`
+## `users`
 | column name           | data type | details                   |
 |-----------------------|-----------|---------------------------|
 | **`id`**              | integer   | not null, primary key     |
@@ -19,7 +17,7 @@ Schema:
 * add index on email
 * add index on session_token, unique: true
     
-## `Servers`
+## `servers`
 
 | column name      | data type | details               |
 |------------------|-----------|-----------------------|
@@ -34,7 +32,7 @@ Schema:
 * `channels` references `channels`
 * add index on name, unique: true
 
-## `Channels`
+## `channels`
 | column name      | data type | details                   |
 |------------------|-----------|---------------------------|
 | **`id`**           | integer   | not null, primary key   |
@@ -47,7 +45,7 @@ Schema:
 * `server_id` references `Servers`
 * `messages_ids` references `Messages`
 
-## `Messages`
+## `messages`
 | column name      | data type | details                        |
 |------------------|-----------|--------------------------------|
 | **`id`**         | integer   | not null, primary key          |
@@ -62,7 +60,7 @@ Schema:
 
 Is this joins table needed, since I have an author in the message itself?
 I will not be looking for messages from users.
-## `Messages`
+## `messages`
 | column name      | data type | details                        |
 |------------------|-----------|--------------------------------|
 | **`id`**         | integer   | not null, primary key          |

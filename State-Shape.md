@@ -22,22 +22,19 @@
       1: {
         id: 1,
         ownerId: 1,
-        name: "My Own Server =D",
-        channels: [1, 2, 5]
+        name: "My Own Server =D"
       },
 
       2: {
         id: 2,
         ownerId: 298,
-        name: "Overwatch",
-        channels: [3, 6, 9]
+        name: "Overwatch"
       },
 
       3: {
         id: 3,
         ownerId: 3,
-        name: "Racket Team",
-        channels: [4, 7]
+        name: "Racket Team"
       },
     },
 

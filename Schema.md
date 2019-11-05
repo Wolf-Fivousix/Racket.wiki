@@ -20,12 +20,10 @@
 | **`id`**         | integer   | not null, primary key |
 | **`owner_id`**   | integer   | not null, foreign key |
 | **`name`**       | string    | not null, indexed     |
-| **`channels`**   | integer   | indexed, foreign key  |
 | **`created_at`** | datetime  | not null              |
 | **`updated_at`** | datetime  | not null              |
 
 * `owner_id` references `users`.
-* `channels` references `channels`.
 * add index on name, unique: true.
 
 ## `server_members`
